@@ -1,3 +1,4 @@
+<img width="1400" height="349" alt="1779208411938" src="https://github.com/user-attachments/assets/2c0abaf0-91fd-4fda-92dc-94b6518b2794" />
 <h1 align="center">Hi 👋, I'm Manisha Nahak</h1>
 <h3 align="center">💻 Full Stack Developer | Building Responsive & High-Performance Web Apps</h3>
 
